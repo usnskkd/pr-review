@@ -1,0 +1,22 @@
+.DS_Store
+
+# Java
+backend/target/
+*.class
+
+# Node
+frontend/node_modules/
+frontend/dist/
+*.tsbuildinfo
+frontend/vite.config.js
+frontend/vite.config.d.ts
+
+# Env
+.env
+*.local
+.mysql-data/
+.mysql-run/
+
+# IDE
+.idea/
+.vscode/
